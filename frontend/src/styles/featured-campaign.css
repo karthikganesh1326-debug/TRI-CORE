@@ -1,0 +1,118 @@
+.featured-campaign {
+  width: 100%;
+  padding: 64px 5%;
+  color: #fff;
+  background-color: #07152d;
+  background-image: repeating-linear-gradient(
+    135deg,
+    transparent 0,
+    transparent 38px,
+    rgba(57, 132, 255, 0.08) 39px,
+    rgba(57, 132, 255, 0.08) 41px
+  );
+}
+
+.featured-campaign__container {
+  max-width: 1600px;
+  margin: 0 auto;
+}
+
+.featured-campaign__content {
+  padding: 24px;
+}
+
+.featured-campaign__eyebrow {
+  display: inline-block;
+  margin-bottom: 18px;
+  color: #58a6ff;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+}
+
+.featured-campaign h2 {
+  max-width: 600px;
+  margin: 0 0 20px;
+  font-size: clamp(2rem, 3.4vw, 3.5rem);
+  font-weight: 700;
+  line-height: 1.15;
+}
+
+.featured-campaign p {
+  max-width: 600px;
+  margin-bottom: 28px;
+  color: #e2e8f0;
+  font-size: 1.1rem;
+  line-height: 1.6;
+}
+
+.featured-campaign__actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 18px;
+}
+
+.featured-campaign__primary-button {
+  padding: 12px 24px;
+  border: 0;
+  border-radius: 4px;
+  background: #3984ff;
+  color: #fff;
+  font-weight: 600;
+}
+
+.featured-campaign__primary-button:hover,
+.featured-campaign__primary-button:focus {
+  background: #62a0ff;
+  color: #fff;
+}
+
+.featured-campaign__secondary-link {
+  color: #fff;
+  text-decoration: none;
+}
+
+.featured-campaign__secondary-link:hover {
+  color: #58a6ff;
+}
+
+.featured-campaign__secondary-link span {
+  margin-left: 8px;
+  font-size: 1.4rem;
+}
+
+.featured-campaign__image {
+  display: block;
+  width: 100%;
+  min-height: 320px;
+  max-height: 500px;
+  border-radius: 18px;
+  object-fit: cover;
+}
+
+@media (max-width: 991.98px) {
+  .featured-campaign {
+    padding: 48px 4%;
+  }
+
+  .featured-campaign__content {
+    padding: 0;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .featured-campaign {
+    padding: 36px 5%;
+  }
+
+  .featured-campaign__image {
+    min-height: 240px;
+    border-radius: 12px;
+  }
+
+  .featured-campaign__actions {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}

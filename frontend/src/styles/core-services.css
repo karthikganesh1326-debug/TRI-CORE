@@ -1,0 +1,135 @@
+.core-services {
+  padding: 72px 0;
+  background: #f3f3f4;
+}
+
+.core-services__intro {
+  max-width: 720px;
+  margin-bottom: 32px;
+}
+
+.core-services__eyebrow {
+  display: inline-block;
+  margin-bottom: 10px;
+  color: #2879d0;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.15em;
+}
+
+.core-services__intro h2 {
+  margin: 0 0 12px;
+  color: #101c2c;
+  font-size: clamp(1.8rem, 3vw, 2.6rem);
+  font-weight: 700;
+}
+
+.core-services__intro p {
+  max-width: 620px;
+  margin: 0;
+  color: #526174;
+  font-size: 1.05rem;
+  line-height: 1.6;
+}
+
+.core-services__card {
+  position: relative;
+  display: block;
+  height: 350px;
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  border-radius: 1px;
+  background: #0b1a30;
+  color: #f8f7f7;
+  text-decoration: none;
+  isolation: isolate;
+  transition: border-color 180ms ease, box-shadow 180ms ease;
+}
+
+.core-services__image {
+  position: absolute;
+  z-index: -2;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.core-services__shade {
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    transparent 35%,
+    rgba(5, 15, 31, 0.78) 100%
+  );
+  transition: background 200ms ease;
+}
+
+.core-services__card-footer {
+  position: absolute;
+  right: 22px;
+  bottom: 22px;
+  left: 22px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 12px;
+}
+
+.core-services__title {
+  font-size: 1.3rem;
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+.core-services__arrow {
+  flex: 0 0 auto;
+  color: #7bb8ff;
+  font-size: 1.8rem;
+  line-height: 1;
+  transition: transform 180ms ease;
+}
+
+.core-services__card:hover {
+  border-color: #5ca8ff;
+  box-shadow: 0 12px 30px rgba(16, 58, 105, 0.18);
+  color: #f1ecec;
+}
+
+.core-services__card:hover .core-services__shade {
+  background: linear-gradient(
+    180deg,
+    rgba(4, 12, 25, 0.04) 15%,
+    rgba(4, 12, 25, 0.86) 100%
+  );
+  box-shadow: inset 0 0 0 100vmax rgba(28, 91, 145, 0.2);
+}
+
+.core-services__card:hover .core-services__arrow {
+  transform: translateX(5px);
+}
+
+.core-services__card:focus-visible {
+  outline: 3px solid #3984ff;
+  outline-offset: 4px;
+}
+
+@media (max-width: 767.98px) {
+  .core-services {
+    padding: 52px 0;
+  }
+
+  .core-services__card {
+    height: 290px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .core-services__card,
+  .core-services__shade,
+  .core-services__arrow {
+    transition: none;
+  }
+}

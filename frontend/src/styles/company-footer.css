@@ -1,0 +1,261 @@
+.company-explore,
+.company-footer {
+  color: #f4f7fb;
+  background: #07152b;
+}
+
+/* Explore TRI-CORE section */
+
+.company-explore {
+  padding: 64px 0 44px;
+  border-bottom: 1px solid rgba(220, 232, 247, 0.25);
+}
+
+.company-explore__intro {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 32px;
+  margin-bottom: 48px;
+}
+
+.company-explore__eyebrow {
+  color: #72baff;
+  font-size: 0.95rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+}
+
+.company-explore__intro h2 {
+  margin: 10px 0 0;
+  color: #fff;
+  font-size: clamp(2rem, 3.5vw, 3rem);
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.company-explore__intro > p {
+  max-width: 390px;
+  margin: 0 0 3px;
+  color: #c4d0df;
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+.company-explore__feature,
+.company-explore__contact {
+  position: relative;
+  display: flex;
+  min-height: 390px;
+  height: 100%;
+  flex-direction: column;
+  justify-content: flex-end;
+  overflow: hidden;
+  padding: 26px;
+  color: #fff;
+  text-decoration: none;
+}
+
+.company-explore__feature {
+  background-color: #12253b;
+  background-position: center;
+  background-size: cover;
+}
+
+.company-explore__feature::before {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    rgba(4, 12, 25, 0.04) 15%,
+    rgba(4, 12, 25, 0.86) 100%
+  );
+  content: "";
+  transition: background-color 180ms ease;
+}
+
+.company-explore__feature:hover::before {
+  background-color: rgba(28, 91, 145, 0.2);
+}
+
+.company-explore__feature-copy {
+  position: relative;
+  display: grid;
+  justify-items: start;
+  gap: 10px;
+}
+
+.company-explore__feature-label,
+.company-explore__contact-label {
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+}
+
+.company-explore__feature-label {
+  color: #a9d8ff;
+}
+
+.company-explore__feature-title,
+.company-explore__contact-title {
+  max-width: 380px;
+  font-size: clamp(1.2rem, 1.8vw, 1.55rem);
+  font-weight: 650;
+  line-height: 1.35;
+}
+
+.company-explore__feature-link,
+.company-explore__contact-link {
+  margin-top: 5px;
+  font-size: 0.95rem;
+  font-weight: 600;
+}
+
+.company-explore__feature-link {
+  color: #fff;
+}
+
+.company-explore__contact {
+  min-height: 390px;
+  background: #00c7d9;
+  color: #07152b;
+}
+
+.company-explore__contact:hover {
+  background: #27d5e3;
+  color: #07152b;
+}
+
+.company-explore__contact-label {
+  color: #123650;
+}
+
+.company-explore__contact-link {
+  color: #07152b;
+}
+
+/* Footer below the divider */
+
+.company-footer {
+  padding: 38px 0 20px;
+}
+
+.company-footer__brand {
+  color: #fff;
+  font-size: 1.8rem;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  text-decoration: none;
+}
+
+.company-footer__brand span {
+  color: #55aaff;
+}
+
+.company-footer__tagline {
+  max-width: 280px;
+  margin: 12px 0;
+  color: #c1ccda;
+  line-height: 1.55;
+}
+
+.company-footer__email {
+  color: #9bcfff;
+  text-decoration: none;
+}
+
+.company-footer__socials {
+  display: flex;
+  gap: 10px;
+  margin-top: 18px;
+}
+
+.company-footer__socials a {
+  display: grid;
+  width: 34px;
+  height: 34px;
+  place-items: center;
+  border: 1px solid rgba(220, 232, 247, 0.4);
+  border-radius: 50%;
+  color: #fff;
+  font-size: 0.8rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.company-footer__socials a:hover {
+  border-color: #77baff;
+  background: #155589;
+}
+
+.company-footer__column-title {
+  margin: 5px 0 16px;
+  color: #fff;
+  font-size: 0.95rem;
+  font-weight: 700;
+}
+
+.company-footer__links {
+  display: grid;
+  gap: 11px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.company-footer__links a,
+.company-footer__bottom a {
+  color: #c1ccda;
+  font-size: 0.9rem;
+  text-decoration: none;
+}
+
+.company-footer__links a:hover,
+.company-footer__bottom a:hover,
+.company-footer__email:hover {
+  color: #fff;
+}
+
+.company-footer__bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-top: 36px;
+  padding-top: 18px;
+  border-top: 1px solid rgba(220, 232, 247, 0.25);
+  color: #aebdce;
+  font-size: 0.82rem;
+}
+
+.company-footer__bottom nav {
+  display: flex;
+  gap: 20px;
+}
+
+/* Mobile layout */
+
+@media (max-width: 767.98px) {
+  .company-explore__intro {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 12px;
+    margin-bottom: 32px;
+  }
+
+  .company-explore__feature,
+  .company-explore__contact {
+    min-height: 300px;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .company-explore {
+    padding-top: 42px;
+  }
+
+  .company-footer__bottom {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
